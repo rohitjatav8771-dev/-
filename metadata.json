@@ -1,0 +1,6 @@
+{
+  "name": "बच्चों की पाठशाला",
+  "description": "Free offline kids learning app for Hindi Varnamala, English ABCD, and Counting 1-100 with clear voice pronunciation and Parent Lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

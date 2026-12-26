@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">बच्चों की पाठशाला</string>
+    <string name="app_subtitle">सीखो • बोलो • मुस्कुराओ</string>
+
+    <!-- Home Screen -->
+    <string name="parent_lock">अभिभावक लॉक</string>
+    <string name="home_section_hindi_title">हिंदी वर्णमाला</string>
+    <string name="home_section_hindi_sub">अ से ज्ञ तक</string>
+    <string name="home_section_english_title">English ABCD</string>
+    <string name="home_section_english_sub">A से Z • Capital &amp; Small</string>
+    <string name="home_section_counting_title">गिनती</string>
+    <string name="home_section_counting_sub">1 से 100 तक</string>
+
+    <!-- Learning Screen Controls -->
+    <string name="btn_home">होम</string>
+    <string name="btn_previous">पिछला</string>
+    <string name="btn_next">अगला</string>
+    <string name="btn_listen">सुनें</string>
+    <string name="btn_restart_one">फिर से 1 से शुरू</string>
+    <string name="btn_restart_start">शुरुआत से दोहराएं</string>
+    <string name="tap_for_next">अगले के लिए छुएं</string>
+    <string name="counting_done_banner">शाबाश! 1 से 100 पूरी हुई!</string>
+    <string name="hindi_done_banner">शाबाश! अ से ज्ञ पूरी हुई!</string>
+    <string name="english_done_banner">Awesome! A to Z Complete!</string>
+    <string name="voice_speaking">बोल रहा हूँ…</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_mascot">Friendly owl teacher mascot</string>
+    <string name="cd_hindi_card_art">Cartoon pomegranate, marigold, and lotus illustration</string>
+    <string name="cd_english_card_art">Cartoon apple, blocks, and duck illustration</string>
+    <string name="cd_counting_card_art">Cartoon abacus, balloons, and smiling stars illustration</string>
+    <string name="cd_parent_lock">Open Parent Lock</string>
+    <string name="cd_home_button">Return to Home Screen</string>
+    <string name="cd_previous_button">Previous item</string>
+    <string name="cd_next_button">Next item</string>
+    <string name="cd_replay_sound">Replay pronunciation</string>
+
+    <!-- Parent Lock & Settings -->
+    <string name="parent_pin_title">अभिभावक पिन दर्ज करें</string>
+    <string name="parent_pin_exit_title">बाहर निकलने के लिए पिन</string>
+    <string name="parent_pin_default_hint">पहली बार के लिए डिफ़ॉल्ट पिन: 1234</string>
+    <string name="parent_pin_error">गलत पिन! कृपया फिर से कोशिश करें</string>
+    <string name="parent_hold_hint">माता-पिता के लिए: खोलने हेतु बटन को थोड़ा दबाकर रखें</string>
+    <string name="parent_panel_title">अभिभावक सेटिंग्स</string>
+    <string name="parent_kiosk_title">स्क्रीन पिनिंग (किओस्क मोड)</string>
+    <string name="parent_kiosk_on">स्क्रीन पिन की गई है। हटाने के लिए Back + Recents दबाएं।</string>
+    <string name="parent_kiosk_off">बच्चों को इसी ऐप में सुरक्षित रखने के लिए स्क्रीन पिन करें।</string>
+    <string name="parent_pin_screen">स्क्रीन पिन करें</string>
+    <string name="parent_unpin_screen">स्क्रीन अनपिन करें</string>
+    <string name="parent_sound_title">आवाज़ और गति</string>
+    <string name="parent_auto_speak">नए अक्षर पर अपने आप बोलें</string>
+    <string name="parent_tap_chime">बटन क्लिक की हल्की आवाज़</string>
+    <string name="parent_baby_voice">बच्चे जैसी मीठी आवाज़ (Baby Voice)</string>
+    <string name="parent_speed_label">बोलने की गति</string>
+    <string name="speed_slow">धीमा</string>
+    <string name="speed_normal">सामान्य</string>
+    <string name="speed_fast">तेज़</string>
+    <string name="parent_tts_status_title">ऑफ़लाइन आवाज़ स्थिति</string>
+    <string name="parent_tts_hindi_ok">हिंदी आवाज़: तैयार (ऑफ़लाइन)</string>
+    <string name="parent_tts_hindi_missing">हिंदी आवाज़: फ़ोन TTS सेटिंग्स से डाउनलोड करें</string>
+    <string name="parent_tts_english_ok">English आवाज़: तैयार (ऑफ़लाइन)</string>
+    <string name="parent_tts_english_missing">English आवाज़: सेटिंग्स जांचें</string>
+    <string name="parent_open_tts">TTS सेटिंग्स खोलें</string>
+    <string name="parent_change_pin_title">पिन बदलें</string>
+    <string name="parent_new_pin_label">नया 4 अंकों का पिन</string>
+    <string name="parent_confirm_pin_label">नए पिन की पुष्टि करें</string>
+    <string name="parent_save_pin">नया पिन सेव करें</string>
+    <string name="parent_pin_saved">पिन सफलतापूर्वक बदल दिया गया!</string>
+    <string name="parent_pin_mismatch">दोनों पिन एक जैसे नहीं हैं</string>
+    <string name="parent_pin_invalid">कृपया ठीक 4 अंक दर्ज करें</string>
+    <string name="parent_exit_app">ऐप बंद करें (Exit)</string>
+    <string name="parent_back_kids">बच्चों के मोड में लौटें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_close">बंद करें</string>
+    <string name="kiosk_unavailable">इस डिवाइस पर स्क्रीन पिनिंग उपलब्ध नहीं है</string>
+</resources>
