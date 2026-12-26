@@ -86,7 +86,9 @@ class ExampleRobolectricTest {
         assertEquals(26, LearningRepository.englishLetters.size)
         assertEquals(100, LearningRepository.countingNumbers.size)
         assertEquals("एक", LearningRepository.countingNumbers.first().hindiWord)
+        assertEquals("एक", LearningRepository.countingNumbers.first().speechText)
         assertEquals("सौ", LearningRepository.countingNumbers.last().hindiWord)
+        assertEquals("सौ", LearningRepository.countingNumbers.last().speechText)
 
         val prefs = ParentPrefsRepository(composeTestRule.activity)
         val settings = prefs.getSettings()

@@ -155,7 +155,7 @@ object LearningRepository {
             number = n,
             hindiWord = hindi,
             englishWord = numberToEnglish(n),
-            speechText = "$n, $hindi",
+            speechText = hindi,
             accentHex = countingColors[(n - 1) % countingColors.size]
         )
     }

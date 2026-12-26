@@ -150,7 +150,7 @@ fun LearningScreen(
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     TactileButton(
                         onClick = onHome,
@@ -182,10 +182,12 @@ fun LearningScreen(
                         text = sectionTitle,
                         fontFamily = Baloo2FontFamily,
                         fontWeight = FontWeight.ExtraBold,
-                        fontSize = if (isCompactHeight) 20.sp else 23.sp,
+                        fontSize = if (isCompactHeight) 19.sp else 22.sp,
                         color = InkDark,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        overflow = TextOverflow.Ellipsis,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.weight(1f)
                     )
 
                     Box(
@@ -687,7 +689,12 @@ private fun CountingCardBody(
                 .padding(horizontal = 14.dp, vertical = 5.dp)
         ) {
             Text(
-                text = if (item.number <= 10) "इकाई" else "${item.number / 10} दहाई • ${item.number % 10} इकाई",
+                text = when {
+                    item.number == 100 -> "1 सैकड़ा = सौ"
+                    item.number < 10 -> "इकाई"
+                    item.number % 10 == 0 -> "${item.number / 10} दहाई"
+                    else -> "${item.number / 10} दहाई • ${item.number % 10} इकाई"
+                },
                 fontFamily = NotoDevanagariFontFamily,
                 fontWeight = FontWeight.Bold,
                 fontSize = 13.sp,
